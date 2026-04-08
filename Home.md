@@ -64,7 +64,7 @@
 
 ### Диаграмма вариантов использования
 
-![Диаграмма Use Case](./Use-case_Diagram)
+[Диаграмма Use Case](./Use-case_Diagram)
 
 ---
 
