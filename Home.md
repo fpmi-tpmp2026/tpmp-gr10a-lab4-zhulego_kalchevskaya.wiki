@@ -201,7 +201,7 @@ CREATE TABLE users (
 
 ### Схема БД
 
-![Схема базы данных](./diagrams/database-schema.svg)
+![Схема базы данных](https://raw.githubusercontent.com/zhulegoalina/zhulego_kalchevskaya_code/59c2eef8922498a0f43175041ce14bb4a2d0a956/docs/AutoparkDB.svg)
 
 ### SQL-файл
 
