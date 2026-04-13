@@ -195,18 +195,17 @@ CREATE TABLE users (
 | `calc_earnings_period(start_date, end_date)` | Расчёт заработка всех водителей за период (20% от стоимости) |
 | `calc_earnings_driver(start_date, end_date, last_name)` | Расчёт заработка указанного водителя за период |
 
+### База данных
+
+[База данных](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/data/autopark.db)
+
 ### Схема БД
 
 ![Схема базы данных](./diagrams/database-schema.svg)
 
 ### SQL-файл
 
-[ Скачать SQL-файл](./sql/schema.sql)
-
-## Файлы в репозитории
-
-- [SQL-скрипт для создания БД](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/database/schema.sql)
-- [База данных](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/data/autopark.db)
+[SQL-скрипт для создания БД](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/database/schema.sql)
 
 ### Презентация проекта
 
