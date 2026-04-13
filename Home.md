@@ -146,37 +146,46 @@
 ### Таблицы
 
 ```sql
--- Таблица Автомашины
-CREATE TABLE Cars (
-    car_number VARCHAR(10) PRIMARY KEY,
-    brand VARCHAR(50) NOT NULL,
-    mileage_on_purchase INT DEFAULT 0,
-    load_capacity DECIMAL(10,2) NOT NULL
+-- Table: cars
+CREATE TABLE cars (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    car_number TEXT NOT NULL UNIQUE,
+    brand TEXT NOT NULL,
+    mileage INTEGER NOT NULL,
+    load_capacity REAL NOT NULL
 );
 
--- Таблица Водители
-CREATE TABLE Drivers (
-    employee_id INT PRIMARY KEY,
-    last_name VARCHAR(50) NOT NULL,
-    category VARCHAR(20),
-    experience INT DEFAULT 0,
-    address VARCHAR(100),
-    birth_year INT
+-- Table: drivers
+CREATE TABLE drivers (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    full_name TEXT NOT NULL,
+    category TEXT NOT NULL,
+    experience INTEGER NOT NULL,
+    address TEXT NOT NULL,
+    birth_year INTEGER NOT NULL
 );
 
--- Таблица Заказы
-CREATE TABLE Orders (
-    order_id INT PRIMARY KEY AUTO_INCREMENT,
-    order_date DATE NOT NULL,
-    driver_last_name VARCHAR(50) NOT NULL,
-    car_number VARCHAR(10) NOT NULL,
-    mileage INT DEFAULT 0,
-    cargo_mass DECIMAL(10,2) NOT NULL,
-    cost DECIMAL(10,2) NOT NULL,
-    FOREIGN KEY (driver_last_name) REFERENCES Drivers(last_name),
-    FOREIGN KEY (car_number) REFERENCES Cars(car_number)
+-- Table: orders
+CREATE TABLE orders (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    order_date TEXT NOT NULL,
+    driver_id INTEGER NOT NULL,
+    car_id INTEGER NOT NULL,
+    distance INTEGER NOT NULL,
+    cargo_weight REAL NOT NULL,
+    cost REAL NOT NULL,
+    driver_earnings REAL,
+    FOREIGN KEY (driver_id) REFERENCES drivers(id),
+    FOREIGN KEY (car_id) REFERENCES cars(id)
 );
 
+-- Table: users
+CREATE TABLE users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    username TEXT NOT NULL UNIQUE,
+    password TEXT NOT NULL,
+    role TEXT NOT NULL
+);
 ```
 ### Функции и триггеры
 
@@ -193,6 +202,11 @@ CREATE TABLE Orders (
 ### SQL-файл
 
 [ Скачать SQL-файл](./sql/schema.sql)
+
+## Файлы в репозитории
+
+- [SQL-скрипт для создания БД](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/database/schema.sql)
+- [База данных](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/data/autopark.db)
 
 ### Презентация проекта
 
