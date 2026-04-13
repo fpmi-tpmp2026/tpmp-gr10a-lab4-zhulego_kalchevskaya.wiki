@@ -205,7 +205,7 @@ CREATE TABLE users (
 
 ### SQL-файл
 
-[SQL-скрипт для создания БД](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/database/schema.sql)
+[SQL-скрипт для создания БД](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/database/AutoparkDB_schema.sql)
 
 ### Презентация проекта
 
