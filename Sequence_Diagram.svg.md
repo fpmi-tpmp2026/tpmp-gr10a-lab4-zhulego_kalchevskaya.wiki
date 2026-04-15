@@ -1,1 +1,2 @@
-![Sequence drawio](https://github.com/user-attachments/assets/001a0ad5-64db-447e-93b9-1eaa80333c79)
+<img width="951" height="1821" alt="LAB-Sequence_Diagram drawio" src="https://github.com/user-attachments/assets/039f93b9-76d7-4f17-92e3-f7c55ba7e646" />
+
