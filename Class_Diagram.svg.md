@@ -1,1 +1,1 @@
-![Class drawio](https://github.com/user-attachments/assets/b89748d2-40ad-41b5-bf15-2717c2f2719b)
+<img width="1351" height="1291" alt="LAB-Class_Diagram drawio" src="https://github.com/user-attachments/assets/8c6e1c88-ba12-425b-9946-01737cbf1183" />
