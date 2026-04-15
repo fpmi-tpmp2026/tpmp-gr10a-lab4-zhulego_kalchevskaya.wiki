@@ -1,1 +1,1 @@
-![Deployment drawio](https://github.com/user-attachments/assets/7f83c34b-11e7-46fc-91ce-d49d48f59e8f)
+<img width="1772" height="802" alt="LAB-Deployment_Diagram drawio" src="https://github.com/user-attachments/assets/b518f7f9-5a48-45b0-9145-45ce33d71db4" />
