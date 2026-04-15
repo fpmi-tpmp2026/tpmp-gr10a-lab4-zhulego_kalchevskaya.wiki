@@ -135,7 +135,7 @@
 - Покрытие функций: **64.0%** (32 из 50 функций)
 
 ### Скриншот отчёта LCOV
-![coverage_report](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/docs/coverage_report.png)
+![coverage_report](https://github.com/zhulegoalina/zhulego_kalchevskaya_code/blob/main/docs/coverage_report.png)
 
 ### Детали по файлам
 | Файл | Покрытие строк | Покрытие функций |
