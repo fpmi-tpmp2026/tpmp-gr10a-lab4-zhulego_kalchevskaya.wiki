@@ -1,1 +1,1 @@
-![Activity drawio](https://github.com/user-attachments/assets/d048c6af-8cc0-4424-9cd2-797f9d4d7327)
+<img width="991" height="1041" alt="LAB-Activity_Diagram drawio" src="https://github.com/user-attachments/assets/017aeaa7-11ec-4c13-8063-cb257d2faa60" />
