@@ -1,1 +1,1 @@
-![Component drawio](https://github.com/user-attachments/assets/8d789706-072e-42b4-beb8-201143ed1f23)
+<img width="1921" height="1641" alt="LAB-Component_Diagram drawio" src="https://github.com/user-attachments/assets/5ea54c0a-6556-4d85-9114-2a4c20dc2f93" />
